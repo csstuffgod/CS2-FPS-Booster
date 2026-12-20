@@ -1,0 +1,21 @@
+name: Windows x64
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Test and build portable executable
+        shell: pwsh
+        run: ./build.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FramePilot-CS2-win-x64
+          path: dist/win-x64/
+          if-no-files-found: error

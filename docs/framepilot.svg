@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 210" width="1120" height="210" role="img" aria-labelledby="title">
+  <title id="title">FramePilot / Counter-Strike 2 — Windows x64</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".3"><stop stop-color="#081210"/><stop offset="1" stop-color="#112e24"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#123b2a"/><stop offset=".55" stop-color="#60d696"/><stop offset="1" stop-color="#93ff94"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#3c785a"/></pattern>
+    <pattern id="v" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0V8" stroke="#53d785" stroke-width="2"/></pattern>
+    <path id="trace" d="M550 155h51l14-14h20l13 12h24l35-35h19l12 12h27l45-45h42l12 12h35l43-43h30l10 10h16l22-22h78"/>
+  </defs>
+  <rect width="1120" height="210" rx="14" fill="url(#base)"/>
+  <rect x="535" width="585" height="210" fill="url(#grid)" opacity=".55"/>
+  <path fill="none" stroke="#85ff93" stroke-linejoin="round" stroke-width="7" d="M49 119l24-24 15 15 32-32M94 78h26v26M49 136h71"/>
+  <text x="151" y="122" font-size="73" font-weight="700" font-family="Segoe UI,Arial,sans-serif" fill="#f3fff9" letter-spacing="-3">Frame<tspan fill="#86ff97">Pilot</tspan></text>
+  <g font-family="Consolas,monospace" font-size="15" letter-spacing="2.5" fill="#b4cebf">
+    <text x="156" y="157">COUNTER-STRIKE 2</text>
+    <text x="1062" y="174" text-anchor="end">WIN x64 / 0.9</text>
+  </g>
+  <path fill="url(#v)" opacity=".22" d="M550 155h51l14-14h20l13 12h24l35-35h19l12 12h27l45-45h42l12 12h35l43-43h30l10 10h16l22-22h78v89H810v33H550Z"/>
+  <use href="#trace" fill="none" stroke="url(#line)" stroke-width="3" stroke-linejoin="round"/>
+  <g transform="translate(942 54)" stroke="#90ff9a" fill="none"><circle r="21"/><path d="M-29 0h15M14 0h15M0-29v15M0 14v15"/><circle r="5" fill="#90ff9a"/></g>
+</svg>
