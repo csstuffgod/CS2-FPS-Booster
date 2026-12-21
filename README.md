@@ -11,6 +11,8 @@ FramePilot checks your PC and helps you get more FPS in CS2 at your current reso
   <br>No installation needed &nbsp; · &nbsp; EN / RU
 </p>
 
+**Scan first, then decide.** Open FramePilot, pick a mode and check **Activity** to see exactly what it suggests for your PC. Your settings stay as they are until you click **Apply Auto FPS**.
+
 ## What’s getting in the way?
 
 **Fast PC, but the counter never goes past 300 FPS?** FramePilot checks for frame caps in CS2 and in the NVIDIA settings for the game. If it finds a cap it can remove, you’ll see it before applying changes.
@@ -34,6 +36,45 @@ Extract the [FramePilot ZIP](https://github.com/csstuffgod/CS2-FPS-Booster/relea
 Check **Activity** first. Any startup commands listed there may also affect other Steam accounts on this PC. Click **Apply Auto FPS**. FramePilot saves a backup before making changes. Start CS2 and play a familiar map to see how it feels.
 
 > **Want to go back?** Close CS2. Choose **Restore graphics** to get your old visuals back, or **Undo all** to reverse the last Auto FPS changes.
+
+<details>
+<summary><strong>What does Auto FPS actually change? See all settings</strong></summary>
+
+**First, a scan.** When you open FramePilot, it looks for your active Steam profile, reads your CS2 settings and checks your primary display and graphics card. Pick a mode and review **Activity** to see the changes for your PC. For example, you might see “FPS cap 400 → unlimited.” Opening the app leaves your game settings alone.
+
+**Clicking Apply Auto FPS** starts the process without a second prompt. FramePilot waits for CS2 to close, checks the plan again and makes backups before writing. If your Steam profile or the proposed changes have shifted, you’ll need to review a fresh plan.
+
+### What all three modes can change
+
+| Setting | What FramePilot does |
+| --- | --- |
+| CS2 frame cap | Removes an existing FPS limit. If you’re already below the cap, removing it alone won’t improve FPS. |
+| Vertical sync (V-Sync) | Turns it off if enabled. FPS can go above your refresh rate, but you may notice tearing during fast turns. |
+| Animated avatars | Turns off avatar animations in the game UI. A noticeable FPS gain from this change hasn’t been confirmed. |
+| Startup commands | Can append `fps_max 0` and `cl_allow_animated_avatars 0` to `autoexec.cfg`. Existing lines stay intact, but later commands may override earlier values. Steam accounts using the same CS2 installation share this file. |
+
+### How each mode affects graphics
+
+| In-game setting | Max detail | As in game | Max FPS |
+| --- | --- | --- | --- |
+| Global shadow quality | Very high | Unchanged | Low |
+| Dynamic shadows | All | Unchanged | Unchanged |
+| Models, textures, shaders and particles | Highest | Unchanged | Lowest |
+| Texture filtering | 16× | Unchanged | Lowest |
+| Anti-aliasing (MSAA and CMAA) | Unchanged | Unchanged | Off |
+| Ambient occlusion and surface depth (parallax) | Unchanged | Unchanged | Off |
+
+**All modes keep your resolution by default.** Only Max FPS lets you clear **Keep resolution**. FramePilot may then offer 1920 × 1080 instead of 2560 × 1440 or 3840 × 2160. You need a single monitor, 16:9 fullscreen and support for the same refresh rate at 1080p. Your desktop stays unchanged.
+
+### Graphics drivers and Windows
+
+- **NVIDIA.** With a dedicated CS2 profile, FramePilot can remove the driver FPS cap, turn off forced V-Sync and select “Prefer maximum performance.” This may increase heat and power use. Global settings and other games stay untouched.
+- **AMD and Intel.** Only in-game settings change. The driver control panel stays as you set it.
+- **Read-only checks.** The report shows your refresh rate, HDR status, driver version, selected Steam launch options and CS2 process priority when available. FramePilot leaves your refresh rate, driver installation, BIOS, Reflex and FSR alone.
+
+These are the available changes. Advanced graphics settings require CS2 video configuration format 17. If an option is already set or unavailable, your list can be shorter. Review **Activity** for your actual changes.
+
+</details>
 
 ## How much FPS will I gain?
 
